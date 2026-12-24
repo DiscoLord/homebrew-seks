@@ -1,28 +1,28 @@
 class Seks < Formula
   desc "Show the key bindings of an app in the terminal"
   homepage "https://github.com/DiscoLord/seks"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/DiscoLord/seks/releases/download/v0.1.0/seks-macos-arm64.tar.gz"
-      sha256 "74f05dfe1cb1e0c2bec34b2c2276f871a735db1dea431b0998632d8a2a905069"
+      url "https://github.com/DiscoLord/seks/releases/download/v0.2.0/seks-macos-arm64.tar.gz"
+      sha256 "e9ebd08801eeeca64b08661d690712877011a61e0a1d7bf3be8adf52d6bfd6dd"
     end
     on_intel do
-      url "https://github.com/DiscoLord/seks/releases/download/v0.1.0/seks-macos-x86_64.tar.gz"
-      sha256 "5615e715e6c8fb70bc770404b8dc990d5d0834db92ac735bd2e0c01913b1b6d7"
+      url "https://github.com/DiscoLord/seks/releases/download/v0.2.0/seks-macos-x86_64.tar.gz"
+      sha256 "4a1e979aef81c10a17f34f3aa3dfaaf4d0124fff8bfd364ceeb4b198befbb133"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DiscoLord/seks/releases/download/v0.1.0/seks-linux-arm64.tar.gz"
-      sha256 "981c484ea99b91df70823b15d04586a9fb45b3663cf2eb8f59472106b1cbb411"
+      url "https://github.com/DiscoLord/seks/releases/download/v0.2.0/seks-linux-arm64.tar.gz"
+      sha256 "6c49761ad0e11004123ce4273de136f5c9920ff3ac6e4b159ee0603dd7da4035"
     end
     on_intel do
-      url "https://github.com/DiscoLord/seks/releases/download/v0.1.0/seks-linux-x86_64.tar.gz"
-      sha256 "3763737635b8b05816a9edf34d80275408ebc3336548b68fcbde828645c69da3"
+      url "https://github.com/DiscoLord/seks/releases/download/v0.2.0/seks-linux-x86_64.tar.gz"
+      sha256 "9076247fe216538f85aeb184ce6536098100c643a9039659334b2feeadd74bc2"
     end
   end
 
